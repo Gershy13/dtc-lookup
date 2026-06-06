@@ -148,8 +148,8 @@ Each function accepts either a `uint16_t` or two `uint8_t` bytes — pick whiche
 ## File structure
 
 ```
-dtc_lookup.h                 Public API — include this in your sketch
 src/
+    dtc_lookup.h             Public API — include this in your sketch
     dtc_lookup.cpp           Dispatcher: iterates ALL_TABLES, calls bsearchDTC()
     dtc_lookup_private.h     Internal: DTCEntry, DTCTable, bsearchDTC()
     manufacturers/
@@ -157,7 +157,7 @@ src/
         gm_opel.cpp          GM / Opel / Vauxhall manufacturer-specific P1 codes
 ```
 
-`dtc_lookup.h` lives in the root as required by the Arduino library spec. Everything else is under `src/` so Arduino IDE and PlatformIO both compile subdirectories recursively.
+`dtc_lookup.h` lives in `src/` alongside the rest of the library source. Arduino IDE and PlatformIO both add `src/` to the include path automatically, so `#include "dtc_lookup.h"` works from any sketch.
 
 ---
 
