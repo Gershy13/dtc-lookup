@@ -34,7 +34,7 @@ lib_deps =
     https://github.com/Gershy13/dtc-lookup
 ```
 
-Or search for `dtc-lookup` in the PlatformIO library registry once published.
+Or search for `dtc-lookup` in the PlatformIO library registry
 
 ### Arduino IDE
 
