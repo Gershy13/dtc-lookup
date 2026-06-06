@@ -1,0 +1,19 @@
+{
+  "name": "dtc-lookup",
+  "version": "1.0.0",
+  "description": "OBD2 DTC (Diagnostic Trouble Code) lookup library for Arduino and ESP32. SAE J2012 generic codes + manufacturer-specific tables. Add your own manufacturer file and contribute back",
+  "keywords": ["obd2", "dtc", "canbus", "can", "automotive", "diagnostic", "fault code"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Gershy13/dtc-lookup"
+  },
+  "authors": [
+    {
+      "name": "Gershy13",
+      "maintainer": true
+    }
+  ],
+  "license": "MIT",
+  "frameworks": ["arduino"],
+  "platforms": "*"
+}
