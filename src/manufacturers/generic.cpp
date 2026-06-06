@@ -285,7 +285,7 @@ static const DTCEntry ENTRIES[] = {
     {0xC164, "Lost Communication With Steering Angle Sensor Module"},
 };
 
-const DTCTable DTC_TABLE_GENERIC = {
+extern const DTCTable DTC_TABLE_GENERIC = {
     ENTRIES,
     (int)(sizeof(ENTRIES) / sizeof(ENTRIES[0]))
 };

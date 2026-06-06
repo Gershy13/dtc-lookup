@@ -144,7 +144,7 @@ static const DTCEntry ENTRIES[] = {
     {0x1870, "Transmission Component Slipping"},
 };
 
-const DTCTable DTC_TABLE_GM_OPEL = {
+extern const DTCTable DTC_TABLE_GM_OPEL = {
     ENTRIES,
     (int)(sizeof(ENTRIES) / sizeof(ENTRIES[0]))
 };
